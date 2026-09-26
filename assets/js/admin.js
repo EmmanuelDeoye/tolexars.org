@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const phone = app.phone ? app.phone.replace(/\s/g, '') : '';
         const email = app.email || '';
         const name = app.fullName.split(' ')[0];
-        const message = `🎉 Hello ${name}, congratulations! Your volunteer application with Tolexars Therapy Services has been APPROVED. We're excited to have you on board. Our team will reach out shortly with orientation details. Welcome to the family! 💙`;
+        const message = `🎉 Hello ${name}, congratulations! Your volunteer application with Tolexars Foundation has been APPROVED. We're excited to have you on board. Our team will reach out shortly with orientation details. Welcome to the family! 💙`;
         
         if (contactMethod === 'whatsapp' && phone) {
             let cleanPhone = phone.replace(/^0/, '234');
@@ -238,7 +238,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const email = application.email || '';
         const name = application.fullName.split(' ')[0];
         const statusMsg = application.status === 'approved' ? 'approved volunteer' : 'pending application';
-        const message = `Hello ${name}, this is Tolexars Therapy Services. Regarding your ${statusMsg}, we'd like to connect with you. Please respond at your earliest convenience. Thank you!`;
+        const message = `Hello ${name}, this is Tolexars Foundation. Regarding your ${statusMsg}, we'd like to connect with you. Please respond at your earliest convenience. Thank you!`;
         
         if (contactMethod === 'whatsapp' && phone) {
             let cleanPhone = phone.replace(/^0/, '234');
@@ -424,7 +424,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!imageData) return;
         
         const certNumber = certificateNumberInput ? certificateNumberInput.value : generateCertificateNumber();
-        const message = `🎓 *CERTIFICATE OF VOLUNTEERING* 🎓\n\nDear ${currentCertVolunteer.fullName},\n\nCongratulations! You have been awarded a Certificate of Volunteering by Tolexars Therapy Services in recognition of your outstanding service and dedication.\n\n📜 *Your certificate has been generated and downloaded.* Please check your device's Downloads folder.\n\nCertificate No: ${certNumber}\nYear: ${new Date().getFullYear()}\n\nThank you for making a difference!\n\n- Tolexars Therapy Services Team`;
+        const message = `🎓 *CERTIFICATE OF VOLUNTEERING* 🎓\n\nDear ${currentCertVolunteer.fullName},\n\nCongratulations! You have been awarded a Certificate of Volunteering by Tolexars Foundation in recognition of your outstanding service and dedication.\n\n📜 *Your certificate has been generated and downloaded.* Please check your device's Downloads folder.\n\nCertificate No: ${certNumber}\nYear: ${new Date().getFullYear()}\n\nThank you for making a difference!\n\n- Tolexars Foundation Team`;
         
         const contactMethod = currentCertVolunteer.contactMethod || 'whatsapp';
         const phone = currentCertVolunteer.phone ? currentCertVolunteer.phone.replace(/\s/g, '') : '';

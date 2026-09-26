@@ -1,14 +1,41 @@
-# Portfolio Responsive Complete
-## [Watch it on youtube](https://youtu.be/AKNvTxWOdKw)
-### Portfolio Responsive Complete
+# Tolexars Foundation — website
 
-- Responsive Personal Portfolio Website HTML CSS & JavaScript.
-- Contains animations when scrolling.
-- Smooth scrolling in each section.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+Static website for **Tolexars Foundation** (formerly Tolexars Therapy Services), served at www.tolexars.com.ng.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+## Pages
 
-![preview img](/preview.png)
+| Page | Purpose |
+| --- | --- |
+| `index.html` | Home: hero slideshow, impact, programmes, stories, partners, contact |
+| `about.html` | Story timeline, mission & vision, 2030 roadmap, values, leadership |
+| `programs.html` | The four programmes in detail, comparison table, enquiry form |
+| `partner.html` | Partnership avenues, process and enquiry form |
+| `volunteer.html` | General & professional volunteer applications (Firebase) |
+| `gallery.html` | Filterable photo gallery with lightbox |
+| `team.html` | Leadership and clinical disciplines |
+| `testimonials.html` | Stories of impact |
+| `404.html` | Not-found page |
+| `admin.html` | Volunteer management dashboard (unchanged apart from the new name) |
 
+## Assets
+
+- `assets/css/foundation.css`: the whole design system (colours, type, layout, components, animation).
+- `assets/js/foundation.js`: preloader, page transitions, scroll reveals, counters, slideshow, pinned horizontal scroll, parallax, slider, lightbox, contact forms. It has no dependencies.
+- `assets/js/volunteers.js` + `configure.js`: Firebase volunteer forms (unchanged).
+- `assets/img/web/`: resized, web-optimised photos. Originals remain in `assets/img/`.
+
+## Editing pages
+
+The header, menus and footer are shared. Edit the sources in `_build/`, then regenerate the HTML:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File _build/build.ps1
+```
+
+- `_build/_head.html`: `<head>`, preloader, header and mobile menu
+- `_build/_foot.html`: footer and floating buttons
+- `_build/<page>.src.html`: each page's content. The `<!--@title …-->`, `@desc`, `@active`, `@og`, `@headextra` and `@scripts` lines set the per-page values.
+
+Editing a generated `.html` file directly also works, but the next build overwrites it.
+
+Motion respects the visitor's *reduce motion* setting.

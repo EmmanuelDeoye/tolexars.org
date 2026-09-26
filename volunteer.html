@@ -2,175 +2,217 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Volunteer & Professionals - Tolexars Therapy Services</title>
-    
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/volunteers.css">
-    
-    <!-- Box Icons -->
-    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <!-- Firebase -->
-    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
-    <script src="assets/js/configure.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Volunteer & Professionals — Tolexars Foundation</title>
+    <meta name="description" content="Volunteer with Tolexars Foundation as a general volunteer or a licensed professional and help people living with disabilities thrive.">
+    <meta name="theme-color" content="#0a1215">
+    <link rel="canonical" href="https://www.tolexars.com.ng/volunteer.html">
+    <link rel="icon" type="image/png" href="assets/img/web/logo.png">
+    <link rel="apple-touch-icon" href="assets/img/web/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tolexars Foundation">
+    <meta property="og:title" content="Volunteer & Professionals — Tolexars Foundation">
+    <meta property="og:description" content="Volunteer with Tolexars Foundation as a general volunteer or a licensed professional and help people living with disabilities thrive.">
+    <meta property="og:image" content="https://www.tolexars.com.ng/assets/img/web/first.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('tlx-pt')==='1'){document.documentElement.classList.add('pt-in');sessionStorage.removeItem('tlx-pt')}else if(!sessionStorage.getItem('tlx-visited')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('first-visit')}}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/foundation.css">
+
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Preloader (first visit per session) -->
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader__panel preloader__panel--top"></div>
+        <div class="preloader__panel preloader__panel--bottom"></div>
+        <div class="preloader__inner">
+            <div class="preloader__mark">
+                <svg class="preloader__ring" viewBox="0 0 120 120"><defs><linearGradient id="plGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fe0f0"/><stop offset="1" stop-color="#b3172a"/></linearGradient></defs><circle class="track" cx="60" cy="60" r="54"/><circle class="bar" cx="60" cy="60" r="54"/></svg>
+                <img src="assets/img/web/logo.png" alt="">
+            </div>
+            <div class="preloader__word"><span style="animation-delay:.15s">T</span><span style="animation-delay:.2s">o</span><span style="animation-delay:.25s">l</span><span style="animation-delay:.3s">e</span><span style="animation-delay:.35s">x</span><span style="animation-delay:.4s">a</span><span style="animation-delay:.45s">r</span><span style="animation-delay:.5s">s</span></div>
+            <div class="preloader__sub">Foundation</div>
+        </div>
+        <div class="preloader__count">000</div>
+    </div>
+
+    <div class="curtain" aria-hidden="true"><span></span><span></span><span><img src="assets/img/web/logo.png" alt=""></span></div>
+    <div class="cursor" aria-hidden="true"></div><div class="cursor-dot" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
     <!--===== HEADER =====-->
-       <header class="l-header">
-        <nav class="nav bd-grid">
-            <div class="container">
-                <a href="index.html">
-                    <img src="assets/img/brand.png" alt="Tolexars logo" class="logo">
-                </a>
-            </div>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="brand" aria-label="Tolexars Foundation — home">
+                <img src="assets/img/web/logo.png" alt="" width="46" height="46">
+                <span class="brand__text"><span class="brand__name">Tolexars</span><span class="brand__tag">Foundation</span></span>
+            </a>
 
-            <div class="nav__menu" id="nav-menu">
+            <nav class="nav" aria-label="Primary">
                 <ul class="nav__list">
-                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
-                    
-                    <!-- About Dropdown -->
-                    <li class="nav__item nav__item--dropdown">
-                        <a href="#" class="nav__link dropdown-toggle">
-                            About Us <i class='bx bx-chevron-down dropdown-icon'></i>
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a href="about.html" class="dropdown-item">Our Story</a></li>
-                            <li><a href="about.html#mission-vision" class="dropdown-item">Mission & Vision</a></li>
-                            <li><a href="team.html" class="dropdown-item">Our Team</a></li>
-                        </ul>
+                    <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="about.html">About <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="dropdown">
+                            <a href="about.html#story"><i class="fa-solid fa-seedling"></i><span><strong>Our Story</strong><small>From a Lagos practice to a foundation</small></span></a>
+                            <a href="about.html#mission"><i class="fa-solid fa-compass"></i><span><strong>Mission &amp; Vision</strong><small>What we exist to change</small></span></a>
+                            <a href="about.html#values"><i class="fa-solid fa-gem"></i><span><strong>Our Values</strong><small>The principles behind every decision</small></span></a>
+                            <a href="team.html"><i class="fa-solid fa-user-group"></i><span><strong>Leadership &amp; Team</strong><small>The people behind the impact</small></span></a>
+                        </div>
                     </li>
-                    
-                    <!-- Services Dropdown -->
-                    <li class="nav__item nav__item--dropdown">
-                        <a href="#" class="nav__link dropdown-toggle">
-                            Our Work <i class='bx bx-chevron-down dropdown-icon'></i>
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a href="index.html#work" class="dropdown-item">Our Services</a></li>
-                            <li><a href="programs.html" class="dropdown-item active-link">Our Programs</a></li>
-                            <li><a href="gallery.html" class="dropdown-item">Gallery</a></li>
-                            <li><a href="testimonials.html" class="dropdown-item">Testimonials</a></li>
-                        </ul>
+                    <li class="nav__item">
+                        <a class="nav__link" href="programs.html">Our Work <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="dropdown">
+                            <a href="programs.html"><i class="fa-solid fa-hand-holding-heart"></i><span><strong>Programmes</strong><small>Four initiatives, one promise</small></span></a>
+                            <a href="gallery.html"><i class="fa-solid fa-images"></i><span><strong>Gallery</strong><small>Moments from the field</small></span></a>
+                            <a href="testimonials.html"><i class="fa-solid fa-quote-left"></i><span><strong>Stories of Impact</strong><small>In the words of families we serve</small></span></a>
+                        </div>
                     </li>
-                    
-                    <!-- Get Involved Dropdown -->
-                    <li class="nav__item nav__item--dropdown active">
-                        <a href="#" class="nav__link dropdown-toggle active-link">
-                            Get Involved <i class='bx bx-chevron-down dropdown-icon'></i>
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a href="volunteer.html" class="dropdown-item">Volunteer</a></li>
-                            <li><a href="professional-registration.html" class="dropdown-item">Join as Professional</a></li>
-                            <li><a href="index.html#partners" class="dropdown-item">Partnership</a></li>
-                        </ul>
+                    <li class="nav__item">
+                        <a class="nav__link is-active" href="partner.html">Get Involved <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="dropdown">
+                            <a href="partner.html"><i class="fa-solid fa-handshake-angle"></i><span><strong>Partner With Us</strong><small>Corporate, institutional &amp; individual</small></span></a>
+                            <a href="volunteer.html"><i class="fa-solid fa-people-carry-box"></i><span><strong>Volunteer</strong><small>Give time, skills or heart</small></span></a>
+                            <a href="volunteer.html#professional"><i class="fa-solid fa-user-doctor"></i><span><strong>Join as a Professional</strong><small>Therapists &amp; clinicians</small></span></a>
+                        </div>
                     </li>
-                    
-                    <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+                    <li class="nav__item"><a class="nav__link" href="index.html#contact">Contact</a></li>
                 </ul>
-                
-                <!-- Mobile Menu Close Button -->
-                <div class="nav__close" id="nav-close">
-                    <i class='bx bx-x'></i>
-                </div>
-            </div>
+                <a href="partner.html" class="btn btn--teal btn--sm header__cta" data-magnetic>Partner with us <i class="fa-solid fa-arrow-right"></i></a>
+            </nav>
 
-            <!-- Mobile Menu Overlay -->
-            <div class="nav__overlay" id="nav-overlay"></div>
-
-            <div class="nav__toggle" id="nav-toggle">
-                <i class='bx bx-menu'></i>
-            </div>
-        </nav>
+            <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+        </div>
     </header>
 
-    <main class="l-main">
-        <!--===== VOLUNTEER CARDS SECTION =====-->
-        <section class="volunteer-cards-section section">
-            <div class="volunteer-cards__container bd-grid">
-                <div class="volunteer-header">
-                    <h1 class="section-title">Join Our Mission</h1>
-                    <p class="volunteer-subtitle">Your time, skills, or expertise can change lives</p>
-                    <p class="volunteer-note">Choose the path that fits you best — general volunteer or licensed professional.</p>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu__list">
+            <div class="mobile-menu__group"><a class="mobile-menu__top" href="index.html">Home <i class="fa-solid fa-arrow-right"></i></a></div>
+            <div class="mobile-menu__group">
+                <button class="mobile-menu__top" type="button" aria-expanded="false">About <i class="fa-solid fa-plus"></i></button>
+                <div class="mobile-menu__sub"><div>
+                    <a href="about.html#story">Our Story</a><a href="about.html#mission">Mission &amp; Vision</a><a href="about.html#values">Our Values</a><a href="team.html">Leadership &amp; Team</a>
+                </div></div>
+            </div>
+            <div class="mobile-menu__group">
+                <button class="mobile-menu__top" type="button" aria-expanded="false">Our Work <i class="fa-solid fa-plus"></i></button>
+                <div class="mobile-menu__sub"><div>
+                    <a href="programs.html">Programmes</a><a href="gallery.html">Gallery</a><a href="testimonials.html">Stories of Impact</a>
+                </div></div>
+            </div>
+            <div class="mobile-menu__group">
+                <button class="mobile-menu__top" type="button" aria-expanded="false">Get Involved <i class="fa-solid fa-plus"></i></button>
+                <div class="mobile-menu__sub"><div>
+                    <a href="partner.html">Partner With Us</a><a href="volunteer.html">Volunteer</a><a href="volunteer.html#professional">Join as a Professional</a>
+                </div></div>
+            </div>
+            <div class="mobile-menu__group"><a class="mobile-menu__top" href="index.html#contact">Contact <i class="fa-solid fa-arrow-right"></i></a></div>
+        </div>
+        <div class="mobile-menu__foot">
+            <a href="partner.html" class="btn btn--teal">Partner with us <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="socials">
+                <a href="https://www.instagram.com/tolexars" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/share/14fp8kpsQ6/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.tiktok.com/@tolexars" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://wa.me/2349065038786" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!--===== PAGE HERO =====-->
+        <section class="page-hero grain">
+            <div class="page-hero__media" data-parallax=".15"><img src="assets/img/web/blue.jpg" alt="" fetchpriority="high" style="object-position:center 30%"></div>
+            <div class="container" style="position:relative;z-index:2">
+                <nav class="page-hero__crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right" style="font-size:.6rem"></i><span>Volunteer</span></nav>
+                <h1 class="page-hero__title" data-split>Your time can <em>change a life.</em></h1>
+                <p class="page-hero__lede" data-reveal style="--d:.5s">Students, professionals and anyone with a willing heart: there is a place for you at Tolexars Foundation. Registration takes less than five minutes.</p>
+                <div class="btn-row mt-2" data-reveal style="--d:.7s">
+                    <a href="#paths" class="btn btn--teal" data-magnetic>Choose your path <i class="fa-solid fa-arrow-down"></i></a>
                 </div>
+            </div>
+        </section>
 
-                <div class="cards-grid">
-                    <!-- Professional Volunteer Card -->
-                    <div class="volunteer-card" data-modal="professionalModal">
-                        <div class="card-icon">
-                            <i class="fas fa-user-md"></i>
-                        </div>
+        <!--===== PATHS =====-->
+        <section class="section" id="paths" aria-labelledby="paths-title">
+            <div class="container">
+                <div class="section-head section-head--center">
+                    <span class="eyebrow" data-reveal>Two ways to serve</span>
+                    <h2 class="display" id="paths-title" data-split>Choose the path that <em class="accent-maroon">fits you.</em></h2>
+                </div>
+                <div class="card-grid card-grid--2 cards-grid" data-stagger=".12">
+                    <div class="path-card volunteer-card" data-modal="professionalModal" data-reveal id="professional" data-cursor="Apply">
+                        <img src="assets/img/web/social-ig2.jpg" alt="" loading="lazy">
+                        <span class="path-card__badge">Students &amp; licensed professionals</span>
+                        <span class="path-card__icon"><i class="fa-solid fa-user-doctor"></i></span>
                         <h3 class="card-title">Professional Volunteer</h3>
-                        <p class="card-description">Occupational therapists, speech therapists, physiotherapists, psychologists & other specialists.</p>
-                        <div class="card-badge">Students & Licensed pros welcome</div>
-                        <button class="button card-button">Apply as Professional →</button>
+                        <p class="card-description">Occupational therapists, speech therapists, physiotherapists, psychologists and other specialists offering pro bono care, assessments and mentoring.</p>
+                        <button type="button" class="btn btn--teal card-button">Apply as a professional <i class="fa-solid fa-arrow-right"></i></button>
                     </div>
-
-                    <!-- General Volunteer Card -->
-                    <div class="volunteer-card" data-modal="generalModal">
-                        <div class="card-icon">
-                            <i class="fas fa-hands-helping"></i>
-                        </div>
+                    <div class="path-card path-card--maroon volunteer-card" data-modal="generalModal" data-reveal data-cursor="Join">
+                        <img src="assets/img/web/openview.jpg" alt="" loading="lazy">
+                        <span class="path-card__badge">Open to all backgrounds</span>
+                        <span class="path-card__icon"><i class="fa-solid fa-hands-holding-circle"></i></span>
                         <h3 class="card-title">General Volunteer</h3>
-                        <p class="card-description">Support therapy sessions, community outreach, admin, events, and more. No experience needed.</p>
-                        <div class="card-badge">Open to all backgrounds</div>
-                        <button class="button card-button">Volunteer Now →</button>
+                        <p class="card-description">Support therapy sessions, community outreach, admin, media, events and fundraising. No experience needed, just commitment.</p>
+                        <button type="button" class="btn btn--light card-button">Volunteer now <i class="fa-solid fa-arrow-right"></i></button>
                     </div>
                 </div>
             </div>
         </section>
-    </main>
 
-    <!-- ===== MODAL FOR PROFESSIONAL VOLUNTEERS ===== -->
-    <div id="professionalModal" class="modal">
+        <!--===== WHY =====-->
+        <section class="section bg-cream" aria-labelledby="whyv-title">
+            <div class="container">
+                <div class="section-head section-head--split">
+                    <div>
+                        <span class="eyebrow" data-reveal>Why volunteer with us</span>
+                        <h2 class="display mt-1" id="whyv-title" data-split>More than giving time. <em class="accent-teal">Creating impact.</em></h2>
+                    </div>
+                    <p class="lede" data-reveal>Volunteering with our network means real impact in the lives of people living with disabilities and in underserved communities.</p>
+                </div>
+                <div class="card-grid card-grid--3" data-stagger=".1">
+                    <article class="card" data-reveal data-tilt="4"><div class="card__icon"><i class="fa-solid fa-hands-holding-child"></i></div><h3>Make real impact</h3><p>Support children, adults and families who truly need care, advocacy and encouragement.</p></article>
+                    <article class="card" data-reveal data-tilt="4"><div class="card__icon"><i class="fa-solid fa-brain"></i></div><h3>Learn &amp; grow</h3><p>Gain hands-on experience in therapy support, community outreach and disability inclusion.</p></article>
+                    <article class="card" data-reveal data-tilt="4"><div class="card__icon"><i class="fa-solid fa-users"></i></div><h3>Join a community</h3><p>Work alongside passionate therapists, healthcare professionals and fellow volunteers.</p></article>
+                    <article class="card" data-reveal data-tilt="4"><div class="card__icon"><i class="fa-solid fa-certificate"></i></div><h3>Build your profile</h3><p>Receive recognition, references and certificates that strengthen your CV and career.</p></article>
+                    <article class="card" data-reveal data-tilt="4"><div class="card__icon"><i class="fa-solid fa-clock"></i></div><h3>Flexible commitment</h3><p>Volunteer at your own pace: on-site or remote, short-term or long-term.</p></article>
+                    <article class="card" data-reveal data-tilt="4" style="background:var(--ink);color:#fff;border-color:transparent"><div class="card__icon"><i class="fa-solid fa-heart"></i></div><h3>Ready to begin?</h3><p style="color:rgba(255,255,255,.7)">Pick a path above. Our team will contact you with orientation details.</p><a href="#paths" class="link-arrow mt-1" style="color:var(--teal-bright)">Choose a path <i class="fa-solid fa-arrow-up"></i></a></article>
+                </div>
+            </div>
+        </section>
+
+    <!-- ===== MODAL: PROFESSIONAL VOLUNTEERS ===== -->
+    <div id="professionalModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="profModalTitle">
         <div class="modal-content">
             <div class="modal-header">
-                <h2>Professional Volunteer Application</h2>
-                <span class="close-modal">&times;</span>
+                <h2 id="profModalTitle">Professional Volunteer Application</h2>
+                <span class="close-modal" role="button" tabindex="0" aria-label="Close">&times;</span>
             </div>
             <div class="modal-body">
-                <!-- Professional Form Content -->
                 <form id="professionalForm" class="professional-form">
                     <div id="profSuccessMessage" class="success-message" style="display: none;">
-                        <div class="success-icon">
-                            <i class="fas fa-check-circle"></i>
-                        </div>
-                        <h2>Thank you, dedicated professional! 🌟</h2>
+                        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+                        <h2>Thank you, dedicated professional!</h2>
                         <p>We'll review your expertise and reach out with next steps.</p>
                         <button type="button" class="button button--success close-after-success">Close</button>
                     </div>
-
                     <div id="profFormSections">
-                        <!-- Basic Details -->
                         <div class="form-section">
-                            <div class="section-header">
-                                <div class="section-number">1</div>
-                                <h3 class="section-title">Professional Details</h3>
-                            </div>
+                            <div class="section-header"><div class="section-number">1</div><h3 class="section-title">Professional Details</h3></div>
+                            <div class="form-group"><label class="form-label" for="profFullName"><i class="fa-solid fa-user"></i> Full Name *</label><input type="text" id="profFullName" class="form-input" required autocomplete="name"></div>
+                            <div class="form-group"><label class="form-label" for="profPhone"><i class="fa-solid fa-phone"></i> Phone (WhatsApp preferred) *</label><input type="tel" id="profPhone" class="form-input" required autocomplete="tel"></div>
+                            <div class="form-group"><label class="form-label" for="profEmail"><i class="fa-solid fa-envelope"></i> Email Address</label><input type="email" id="profEmail" class="form-input" autocomplete="email"></div>
+                            <div class="form-group"><label class="form-label" for="profLocation"><i class="fa-solid fa-location-dot"></i> City / State *</label><input type="text" id="profLocation" class="form-input" required></div>
                             <div class="form-group">
-                                <label class="form-label"><i class="fas fa-user"></i> Full Name *</label>
-                                <input type="text" id="profFullName" class="form-input" required>
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label"><i class="fas fa-phone"></i> Phone (WhatsApp preferred) *</label>
-                                <input type="tel" id="profPhone" class="form-input" required>
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label"><i class="fas fa-envelope"></i> Email Address</label>
-                                <input type="email" id="profEmail" class="form-input">
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label"><i class="fas fa-map-marker-alt"></i> City / State *</label>
-                                <input type="text" id="profLocation" class="form-input" required>
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label"><i class="fas fa-briefcase"></i> Profession *</label>
+                                <label class="form-label" for="profession"><i class="fa-solid fa-briefcase"></i> Profession *</label>
                                 <select id="profession" class="form-input" required>
                                     <option value="">Select your field</option>
                                     <option value="occupational_therapist">Occupational Therapist</option>
@@ -182,60 +224,47 @@
                                 <input type="text" id="otherProfession" class="form-input" placeholder="If 'Other', please specify" style="margin-top: 8px;">
                             </div>
                             <div class="form-group">
-                                <label class="form-label">Category *</label>
+                                <span class="form-label">Category *</span>
                                 <div class="radio-group">
-                                    <label class="radio-label"><input type="radio" name="professionalCategory" value="student_in_training" required> <span class="radio-custom"></span> Student in Training</label>
-                                    <label class="radio-label"><input type="radio" name="professionalCategory" value="licensed_professional"> <span class="radio-custom"></span> Licensed Professional</label>
+                                    <label class="radio-label"><input type="radio" name="professionalCategory" value="student_in_training" required> Student in Training</label>
+                                    <label class="radio-label"><input type="radio" name="professionalCategory" value="licensed_professional"> Licensed Professional</label>
                                 </div>
                             </div>
                         </div>
-
-                        <!-- Help Areas -->
                         <div class="form-section">
-                            <div class="section-header">
-                                <div class="section-number">2</div>
-                                <h3 class="section-title">How would you like to contribute?</h3>
-                            </div>
+                            <div class="section-header"><div class="section-number">2</div><h3 class="section-title">How would you like to contribute?</h3></div>
                             <div class="checkbox-group">
-                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="pro_bono_sessions"> <span class="checkbox-custom"></span> Offer pro bono therapy sessions</label>
-                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="assessments"> <span class="checkbox-custom"></span> Assist in assessments / screenings</label>
-                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="training_mentoring"> <span class="checkbox-custom"></span> Training & mentoring interns</label>
-                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="admin_support"> <span class="checkbox-custom"></span> Administrative / clinical documentation</label>
-                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="community_outreach"> <span class="checkbox-custom"></span> Professional community outreach</label>
-                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="other_skill"> <span class="checkbox-custom"></span> Other (share in "skills" section)</label>
+                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="pro_bono_sessions"> Offer pro bono therapy sessions</label>
+                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="assessments"> Assist in assessments / screenings</label>
+                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="training_mentoring"> Training &amp; mentoring interns</label>
+                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="admin_support"> Administrative / clinical documentation</label>
+                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="community_outreach"> Professional community outreach</label>
+                                <label class="checkbox-label"><input type="checkbox" name="profHelpOptions[]" value="other_skill"> Other (share in "skills" section)</label>
                             </div>
                         </div>
-
-                        <!-- Availability -->
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">3</div><h3 class="section-title">Availability</h3></div>
-                            <div class="form-group"><label class="form-label">Days available *</label><div class="radio-group"><label class="radio-label"><input type="radio" name="profDaysAvailable" value="weekdays" required> Weekdays</label><label class="radio-label"><input type="radio" name="profDaysAvailable" value="weekends"> Weekends</label><label class="radio-label"><input type="radio" name="profDaysAvailable" value="flexible"> Flexible</label></div></div>
-                            <div class="form-group"><label class="form-label">Time available *</label><div class="radio-group"><label class="radio-label"><input type="radio" name="profTimeAvailable" value="morning" required> Morning</label><label class="radio-label"><input type="radio" name="profTimeAvailable" value="afternoon"> Afternoon</label><label class="radio-label"><input type="radio" name="profTimeAvailable" value="any"> Any</label></div></div>
-                            <div class="form-group"><label class="form-label">Frequency *</label><div class="radio-group"><label class="radio-label"><input type="radio" name="profFrequency" value="occasionally" required> Occasionally</label><label class="radio-label"><input type="radio" name="profFrequency" value="onceWeekly"> Once a week</label><label class="radio-label"><input type="radio" name="profFrequency" value="flexible"> Flexible / as needed</label></div></div>
+                            <div class="form-group"><span class="form-label">Days available *</span><div class="radio-group"><label class="radio-label"><input type="radio" name="profDaysAvailable" value="weekdays" required> Weekdays</label><label class="radio-label"><input type="radio" name="profDaysAvailable" value="weekends"> Weekends</label><label class="radio-label"><input type="radio" name="profDaysAvailable" value="flexible"> Flexible</label></div></div>
+                            <div class="form-group"><span class="form-label">Time available *</span><div class="radio-group"><label class="radio-label"><input type="radio" name="profTimeAvailable" value="morning" required> Morning</label><label class="radio-label"><input type="radio" name="profTimeAvailable" value="afternoon"> Afternoon</label><label class="radio-label"><input type="radio" name="profTimeAvailable" value="any"> Any</label></div></div>
+                            <div class="form-group"><span class="form-label">Frequency *</span><div class="radio-group"><label class="radio-label"><input type="radio" name="profFrequency" value="occasionally" required> Occasionally</label><label class="radio-label"><input type="radio" name="profFrequency" value="onceWeekly"> Once a week</label><label class="radio-label"><input type="radio" name="profFrequency" value="flexible"> Flexible / as needed</label></div></div>
                         </div>
-
-                        <!-- About & Motivation -->
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">4</div><h3 class="section-title">About You (Optional)</h3></div>
-                            <div class="form-group"><label class="form-label">Current role / workplace</label><input type="text" id="profOccupation" class="form-input"></div>
-                            <div class="form-group"><label class="form-label">Skills or special interests</label><textarea id="profSkills" class="form-textarea" rows="3"></textarea></div>
+                            <div class="form-group"><label class="form-label" for="profOccupation">Current role / workplace</label><input type="text" id="profOccupation" class="form-input"></div>
+                            <div class="form-group"><label class="form-label" for="profSkills">Skills or special interests</label><textarea id="profSkills" class="form-textarea" rows="3"></textarea></div>
                         </div>
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">5</div><h3 class="section-title">Why do you want to volunteer professionally?</h3></div>
-                            <div class="form-group"><textarea id="profMotivation" class="form-textarea" rows="4" required></textarea></div>
+                            <div class="form-group"><textarea id="profMotivation" class="form-textarea" rows="4" required aria-label="Why do you want to volunteer professionally?"></textarea></div>
                         </div>
-
-                        <!-- Agreement -->
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">6</div><h3 class="section-title">Volunteer Agreement</h3></div>
-                            <div class="form-group"><label class="checkbox-label agreement"><input type="checkbox" id="profAgreement" required> <span class="checkbox-custom"></span> I agree to act ethically, maintain confidentiality, and uphold the values of Tolexars Therapy Services.</label></div>
+                            <div class="form-group"><label class="checkbox-label agreement"><input type="checkbox" id="profAgreement" required> I agree to act ethically, maintain confidentiality, and uphold the values of Tolexars Foundation.</label></div>
                         </div>
-
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">7</div><h3 class="section-title">Preferred Contact Method *</h3></div>
                             <div class="radio-group"><label class="radio-label"><input type="radio" name="profContactMethod" value="whatsapp" required> WhatsApp</label><label class="radio-label"><input type="radio" name="profContactMethod" value="phoneCall"> Phone Call</label><label class="radio-label"><input type="radio" name="profContactMethod" value="email"> Email</label></div>
                         </div>
-
                         <div class="form-section submit-section">
                             <button type="submit" class="button button--submit" id="profSubmitBtn"><i class="fas fa-paper-plane"></i> Submit Professional Application</button>
                         </div>
@@ -245,37 +274,35 @@
         </div>
     </div>
 
-    <!-- ===== MODAL FOR GENERAL VOLUNTEERS (original form) ===== -->
-    <div id="generalModal" class="modal">
+    <!-- ===== MODAL: GENERAL VOLUNTEERS ===== -->
+    <div id="generalModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="genModalTitle">
         <div class="modal-content">
             <div class="modal-header">
-                <h2>General Volunteer Interest Form</h2>
-                <span class="close-modal">&times;</span>
+                <h2 id="genModalTitle">General Volunteer Interest Form</h2>
+                <span class="close-modal" role="button" tabindex="0" aria-label="Close">&times;</span>
             </div>
             <div class="modal-body">
                 <form id="volunteerForm" class="volunteer-form__content">
                     <div id="successMessage" class="success-message" style="display: none;">
-                        <div class="success-icon"><i class="fas fa-check-circle"></i></div>
-                        <h2>Thank you for choosing to make a difference 🌱</h2>
+                        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+                        <h2>Thank you for choosing to make a difference</h2>
                         <p>We'll contact you with next steps and orientation details.</p>
                         <button type="button" class="button button--success close-after-success">Close</button>
                     </div>
                     <div id="formSections">
-                        <!-- Basic Details -->
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">1</div><h3 class="section-title">Basic Details</h3></div>
-                            <div class="form-group"><label class="form-label"><i class="fas fa-user"></i> Full Name *</label><input type="text" id="fullName" class="form-input" required></div>
-                            <div class="form-group"><label class="form-label"><i class="fas fa-phone"></i> Phone Number (WhatsApp preferred) *</label><input type="tel" id="phone" class="form-input" required></div>
-                            <div class="form-group"><label class="form-label"><i class="fas fa-envelope"></i> Email Address (optional)</label><input type="email" id="email" class="form-input"></div>
-                            <div class="form-group"><label class="form-label"><i class="fas fa-map-marker-alt"></i> City / State *</label><input type="text" id="location" class="form-input" required></div>
+                            <div class="form-group"><label class="form-label" for="fullName"><i class="fa-solid fa-user"></i> Full Name *</label><input type="text" id="fullName" class="form-input" required autocomplete="name"></div>
+                            <div class="form-group"><label class="form-label" for="phone"><i class="fa-solid fa-phone"></i> Phone Number (WhatsApp preferred) *</label><input type="tel" id="phone" class="form-input" required autocomplete="tel"></div>
+                            <div class="form-group"><label class="form-label" for="email"><i class="fa-solid fa-envelope"></i> Email Address (optional)</label><input type="email" id="email" class="form-input" autocomplete="email"></div>
+                            <div class="form-group"><label class="form-label" for="location"><i class="fa-solid fa-location-dot"></i> City / State *</label><input type="text" id="location" class="form-input" required></div>
                         </div>
-                        <!-- Help Options -->
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">2</div><h3 class="section-title">How Would You Like to Help?</h3><p class="section-subtitle">(Select any that interest you)</p></div>
                             <div class="checkbox-group">
                                 <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="supporting"> Supporting children/adults with special needs (non-clinical)</label>
                                 <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="assisting"> Assisting during therapy sessions or classes</label>
-                                <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="community"> Community outreach & awareness</label>
+                                <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="community"> Community outreach &amp; awareness</label>
                                 <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="office"> Office / admin support</label>
                                 <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="media"> Media, photography, or content creation</label>
                                 <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="socialMedia"> Social media support</label>
@@ -283,26 +310,24 @@
                                 <label class="checkbox-label"><input type="checkbox" name="helpOptions[]" value="notSure"> I'm not sure yet — I'm open to learning</label>
                             </div>
                         </div>
-                        <!-- Availability -->
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">3</div><h3 class="section-title">Availability</h3></div>
-                            <div class="form-group"><label class="form-label">Days available *</label><div class="radio-group"><label class="radio-label"><input type="radio" name="daysAvailable" value="weekdays" required> Weekdays</label><label class="radio-label"><input type="radio" name="daysAvailable" value="weekends"> Weekends</label><label class="radio-label"><input type="radio" name="daysAvailable" value="flexible"> Flexible</label></div></div>
-                            <div class="form-group"><label class="form-label">Time available *</label><div class="radio-group"><label class="radio-label"><input type="radio" name="timeAvailable" value="morning" required> Morning</label><label class="radio-label"><input type="radio" name="timeAvailable" value="afternoon"> Afternoon</label><label class="radio-label"><input type="radio" name="timeAvailable" value="any"> Any</label></div></div>
-                            <div class="form-group"><label class="form-label">How often? *</label><div class="radio-group"><label class="radio-label"><input type="radio" name="frequency" value="occasionally" required> Occasionally</label><label class="radio-label"><input type="radio" name="frequency" value="onceWeekly"> Once a week</label><label class="radio-label"><input type="radio" name="frequency" value="flexible"> Flexible / as needed</label></div></div>
+                            <div class="form-group"><span class="form-label">Days available *</span><div class="radio-group"><label class="radio-label"><input type="radio" name="daysAvailable" value="weekdays" required> Weekdays</label><label class="radio-label"><input type="radio" name="daysAvailable" value="weekends"> Weekends</label><label class="radio-label"><input type="radio" name="daysAvailable" value="flexible"> Flexible</label></div></div>
+                            <div class="form-group"><span class="form-label">Time available *</span><div class="radio-group"><label class="radio-label"><input type="radio" name="timeAvailable" value="morning" required> Morning</label><label class="radio-label"><input type="radio" name="timeAvailable" value="afternoon"> Afternoon</label><label class="radio-label"><input type="radio" name="timeAvailable" value="any"> Any</label></div></div>
+                            <div class="form-group"><span class="form-label">How often? *</span><div class="radio-group"><label class="radio-label"><input type="radio" name="frequency" value="occasionally" required> Occasionally</label><label class="radio-label"><input type="radio" name="frequency" value="onceWeekly"> Once a week</label><label class="radio-label"><input type="radio" name="frequency" value="flexible"> Flexible / as needed</label></div></div>
                         </div>
-                        <!-- About & Why -->
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">4</div><h3 class="section-title">About You (Optional)</h3></div>
-                            <div class="form-group"><label class="form-label">Student / professional?</label><input type="text" id="occupation" class="form-input"></div>
-                            <div class="form-group"><label class="form-label">Skills or interests</label><textarea id="skills" class="form-textarea" rows="3"></textarea></div>
+                            <div class="form-group"><label class="form-label" for="occupation">Student / professional?</label><input type="text" id="occupation" class="form-input"></div>
+                            <div class="form-group"><label class="form-label" for="skills">Skills or interests</label><textarea id="skills" class="form-textarea" rows="3"></textarea></div>
                         </div>
                         <div class="form-section">
-                            <div class="section-header"><div class="section-number">5</div><h3 class="section-title">Why do you want to volunteer?</h3><p class="section-subtitle">(One or two lines is fine 😊)</p></div>
-                            <div class="form-group"><textarea id="motivation" class="form-textarea" rows="4" required></textarea></div>
+                            <div class="section-header"><div class="section-number">5</div><h3 class="section-title">Why do you want to volunteer?</h3><p class="section-subtitle">(One or two lines is fine)</p></div>
+                            <div class="form-group"><textarea id="motivation" class="form-textarea" rows="4" required aria-label="Why do you want to volunteer?"></textarea></div>
                         </div>
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">6</div><h3 class="section-title">Volunteer Agreement</h3></div>
-                            <div class="form-group"><label class="checkbox-label agreement"><input type="checkbox" id="agreement" required> <span class="checkbox-custom"></span> I agree to be respectful, kind, and maintain confidentiality while volunteering.</label></div>
+                            <div class="form-group"><label class="checkbox-label agreement"><input type="checkbox" id="agreement" required> I agree to be respectful, kind, and maintain confidentiality while volunteering.</label></div>
                         </div>
                         <div class="form-section">
                             <div class="section-header"><div class="section-number">7</div><h3 class="section-title">Preferred Contact Method *</h3></div>
@@ -314,33 +339,78 @@
             </div>
         </div>
     </div>
+    </main>
 
     <!--===== FOOTER =====-->
     <footer class="footer">
-        <div class="footer__container bd-grid">
-            <div class="footer__data">
-                <h2 class="footer__title">Finding independence in every action</h2>
-                <p class="footer__description">Providing quality therapy services to enhance your well-being.</p>
+        <div class="container">
+            <div class="footer__top">
+                <h2 data-split>Together, let's make inclusion <em>inevitable.</em></h2>
+                <div class="btn-row">
+                    <a href="partner.html" class="btn btn--teal" data-magnetic>Become a partner <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="volunteer.html" class="btn btn--ghost">Volunteer</a>
+                </div>
             </div>
-            <div class="footer__data">
-                <h2 class="footer__subtitle">Contact Us</h2>
-                <p class="footer__info"><i class='bx bx-phone footer__icon-info'></i> +234 9065038786</p>
-                <p class="footer__info"><i class='bx bx-envelope footer__icon-info'></i> tolexars@gmail.com</p>
-            </div>
-            <div class="footer__data">
-                <h2 class="footer__subtitle">Quick Links</h2>
-                <ul>
-                    <li><a href="index.html" class="footer__link">Home</a></li>
-                    <li><a href="volunteer.html" class="footer__link">Volunteer</a></li>
-                    <li><a href="team.html" class="footer__link">Our team</a></li>
-                    <li><a href="testimonials.html" class="footer__link">Testimonials</a></li>
-                </ul>
+
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="brand" aria-label="Tolexars Foundation — home">
+                        <img src="assets/img/web/logo.png" alt="" width="46" height="46">
+                        <span class="brand__text"><span class="brand__name">Tolexars</span><span class="brand__tag">Foundation</span></span>
+                    </a>
+                    <p>Formerly Tolexars Therapy Services. We champion access to therapy, early assessment and lasting inclusion for people living with disabilities across Nigeria.</p>
+                    <div class="socials">
+                        <a href="https://www.instagram.com/tolexars" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/14fp8kpsQ6/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@tolexars" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://wa.me/2349065038786" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul class="footer__links">
+                        <li><a href="about.html">About the Foundation</a></li>
+                        <li><a href="programs.html">Our Programmes</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="testimonials.html">Stories of Impact</a></li>
+                        <li><a href="team.html">Leadership &amp; Team</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Get involved</h4>
+                    <ul class="footer__links">
+                        <li><a href="partner.html">Partner With Us</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="volunteer.html#professional">Join as a Professional</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Reach us</h4>
+                    <ul class="footer__contact">
+                        <li><i class="fa-solid fa-location-dot"></i><span>44 Shonola Street, Ogba,<br>Lagos, Nigeria</span></li>
+                        <li><i class="fa-solid fa-phone"></i><a href="tel:+2349065038786">+234 906 503 8786</a></li>
+                        <li><i class="fa-solid fa-envelope"></i><a href="mailto:tolexars@gmail.com">tolexars@gmail.com</a></li>
+                        <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/2349065038786" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
-        <p class="footer__copy">&#169; 2025 Tolexars Therapy Services. All rights reserved.</p>
+        <div class="footer__word" aria-hidden="true">Tolexars</div>
+        <div class="container footer__bottom">
+            <span>&copy; <span data-year>2026</span> Tolexars Foundation. All rights reserved.</span>
+            <span>Finding independence in every action.</span>
+        </div>
     </footer>
-    
-    <script src="assets/js/main.js"></script>
+
+    <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="25"/></svg><i class="fa-solid fa-arrow-up"></i></button>
+    <a class="wa-float" href="https://wa.me/2349065038786" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>Chat with us</span></a>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script src="assets/js/configure.js"></script>
     <script src="assets/js/volunteers.js"></script>
+    <script>document.addEventListener('DOMContentLoaded',function(){if(location.hash==='#professional'){var b=document.querySelector('[data-modal="professionalModal"] .card-button');if(b)setTimeout(function(){b.click()},600)}});</script>
+    <script src="assets/js/foundation.js"></script>
 </body>
 </html>
