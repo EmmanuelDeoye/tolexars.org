@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Your document | Tolexars Therapy Foundation</title>
+    <!-- Opens one certificate or letter from a private link sent by the Foundation. -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#0a1215">
+    <link rel="icon" type="image/png" href="assets/img/web/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/foundation.css">
+    <style>
+        .doc-bar { background: var(--ink); color: #fff; padding: 1rem 0; }
+        .doc-bar .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+        .doc-bar .btn-row .btn { min-height: 44px; padding: .7rem 1.2rem; }
+        .doc-pages { display: grid; justify-items: center; gap: 1.5rem; padding: 2rem 0 4rem; }
+        .doc-pages canvas { width: 100%; max-width: 760px; height: auto; background: #fff; box-shadow: var(--shadow); }
+        .doc-pages canvas.wide { max-width: 1040px; }
+        .doc-note { max-width: 52ch; margin: 4rem auto; text-align: center; color: var(--text-soft); }
+        .doc-note i { font-size: 2rem; color: var(--teal); margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+    <header class="doc-bar">
+        <div class="container">
+            <a href="index.html" class="brand" aria-label="Tolexars Foundation — home">
+                <img src="assets/img/web/logo.png" alt="" width="46" height="46">
+                <span class="brand__text"><span class="brand__name">Tolexars</span><span class="brand__tag">Foundation</span></span>
+            </a>
+            <div class="btn-row" data-actions hidden>
+                <button type="button" class="btn btn--teal" data-pdf><i class="fa-solid fa-file-arrow-down"></i> Download PDF</button>
+                <button type="button" class="btn btn--light" data-print><i class="fa-solid fa-print"></i> Print</button>
+            </div>
+        </div>
+    </header>
+    <main class="container">
+        <div class="doc-pages" data-pages><div class="doc-note"><i class="fa-solid fa-spinner fa-spin"></i><p>Opening your document…</p></div></div>
+    </main>
+
+    <script src="assets/js/configure.js"></script>
+    <script src="assets/js/site-data.js"></script>
+    <script src="assets/js/doc-render.js?v=5"></script>
+    <script src="assets/js/document-view.js"></script>
+</body>
+</html>

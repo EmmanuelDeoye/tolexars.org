@@ -14,14 +14,19 @@ Static website for **Tolexars Foundation** (formerly Tolexars Therapy Services),
 | `gallery.html` | Filterable photo gallery with lightbox |
 | `team.html` | Leadership and clinical disciplines |
 | `testimonials.html` | Stories of impact |
+| `blog.html` | Published blog posts (Firebase) |
+| `document.html` | Opens one certificate or letter from a private link |
 | `404.html` | Not-found page |
-| `admin.html` | Volunteer management dashboard (unchanged apart from the new name) |
+| `admin.html` | Admin dashboard: Google sign-in, volunteers, leadership, certificates and letters, blog, social logins, team access, activity logs |
 
 ## Assets
 
 - `assets/css/foundation.css`: the whole design system (colours, type, layout, components, animation).
 - `assets/js/foundation.js`: preloader, page transitions, scroll reveals, counters, slideshow, pinned horizontal scroll, parallax, slider, lightbox, contact forms. It has no dependencies.
-- `assets/js/volunteers.js` + `configure.js`: Firebase volunteer forms (unchanged).
+- `assets/js/volunteers.js` + `configure.js`: Firebase volunteer forms.
+- `assets/js/site-data.js`: leadership team, blog and shared documents, read from the Realtime Database.
+- `assets/js/doc-render.js`: the letterhead and certificate drawings.
+- `assets/js/admin/`, `assets/css/admin.css`: the admin page. Its access rules live outside this site, in `tolexars/firebase/`.
 - `assets/img/web/`: resized, web-optimised photos. Originals remain in `assets/img/`.
 
 ## Editing pages

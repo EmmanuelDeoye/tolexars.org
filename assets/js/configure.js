@@ -9,21 +9,26 @@ const firebaseConfig = {
     appId: "1:827105409630:web:21f070d131cd55b07f12cf",
     measurementId: "G-3K2HJ0RLYH"
 };
+window.TLX_CONFIG = firebaseConfig;
 
-// Check if Firebase is already initialized (prevents duplicate initialization)
-if (!firebase.apps || !firebase.apps.length) {
-    // Initialize Firebase
-    firebase.initializeApp(firebaseConfig);
-} else {
-    // Use the existing app
-    firebase.app();
+// Testing on this computer only: open a page on localhost with ?emulator=1 to use the Firebase
+// emulators instead of the live database (?emulator=0 switches back). It does nothing on the real site.
+window.TLX_EMULATOR = (function () {
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return false;
+    try {
+        const p = new URLSearchParams(location.search).get('emulator');
+        if (p === '1') sessionStorage.setItem('tlx-emu', '1');
+        if (p === '0') sessionStorage.removeItem('tlx-emu');
+        return sessionStorage.getItem('tlx-emu') === '1';
+    } catch (e) { return false; }
+})();
+
+// Pages that load the Firebase SDK get it initialised here (the blog and team pages read without it).
+if (typeof firebase !== 'undefined') {
+    // Check if Firebase is already initialized (prevents duplicate initialization)
+    if (!firebase.apps || !firebase.apps.length) firebase.initializeApp(firebaseConfig);
+    if (window.TLX_EMULATOR) {
+        firebase.database().useEmulator('127.0.0.1', 9000);
+        if (firebase.auth) firebase.auth().useEmulator('http://127.0.0.1:9099', { disableWarnings: true });
+    }
 }
-
-// Export database reference for use in other files
-const database = firebase.database();
-
-// Optional: Enable offline persistence for better user experience
-database.goOnline();
-
-// Log successful connection (for debugging - remove in production)
-console.log('Firebase initialized successfully with database:', firebaseConfig.databaseURL);
